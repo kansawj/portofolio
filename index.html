@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio</title>
+    <!-- For image title-->
+    <link rel="icon" type="image/png" href="img/removebg.png"/>
+
+    <!-- Fonts (google fonts)-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barrio&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    
+    <!-- Feather Icons  -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- My style -->
+    <link rel="stylesheet" href="style.css">
+     <!-- Animation -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <!-- For gallery -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery-js/1.4.0/css/lightgallery.min.css"/>
+</head>
+<body>
+
+<!-- Navbar start -->
+<nav class="navbar">
+  <a href="#" class="navbar-logo">Portofolio<span>Kansa</span><a>     
+  
+  <div class="navbar-nav">
+    <a href="#home">Home</a>
+    <a href="#skill">Skill</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <div class="navbar-extra">
+    <a href="#" id="search"><i data-feather="search"></i></a>
+    <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+  </div>
+</nav>
+<!-- Navbar end -->
+
+<!-- Section Home -->
+<section class="home" id="home">
+  <div class="home-content" data-aos="zoom-in">
+    <h2>Hello everyone! <br>Welcome to my website</h2>
+      <h1>I'm <span>Kansa Wijaya</span></h1>
+      <div class="change-text">
+        <h3>I'm a</h3>
+        <h3>
+          <span class="word">SOFTWARE&nbsp;ENGINEERING</span>
+          <span class="word">WEB&nbsp;DEVELOPER</span>
+          <span class="word">STUDENT&nbsp;</span>
+          <span class="word">SOFTWARE&nbsp;ENGINEERING</span>
+        </h3>
+        <!-- Tetx animasi end -->
+        <p>Terima kasih sudah mengunjungi Website Portofolio milik Saya.<br>
+            Dalam website ini berisi beberapa pengalaman dan projek yang pernah saya kerjakan sebelumnya. 
+            Untuk mengenal lebih lanjut, Silahkan pergi untuk melihat akun media sosial milik saya di bawah ini.</p>
+      </div>
+
+  <!-- Social media icon -->
+  <div class="social-icons">
+    <a href="https://youtube.com/@knsaawjya1" target="_blank">
+      <i data-feather="youtube"></i></a>
+    <a href="https://www.instagram.com/knsawj_" target="_blank">
+      <i data-feather="instagram"></i></a>
+    <a href="https://www.linkedin.com/in/kansa-wijaya-90231a335" target="_blank">
+      <i data-feather="linkedin"></i></a>
+  </div>
+  
+  <!-- Button untuk menuju contact -->
+  <div class="btn-group">
+    <a href="#contact" class="btn">Contact</a>
+  </div>
+</div>
+
+<!-- Menambahkan Gambar -->
+<div class="home-img" data-aos="zoom-in-up">
+  <img src="./img/removebg.png" alt="">
+</div>    
+</section>
+<!-- Section Home end -->
+
+
+<!-- Section Skill  -->
+<section id="skill" class="skill">
+  <h2 class="heading">My Skill</h2>
+  <div class="skills-container" data-aos="zoom-in-down">
+    <p>Kode Program</p>
+    <div class="skill"  data-aos="fade-in">
+        <div class="skill-label">HTML <span>85%</span></div>
+        <div class="skill-bar">
+          <div class="skill-level html" style="width: 85%;"></div>
+        </div>
+    </div>
+    <div class="skill" >
+        <div class="skill-label">CSS <span>80%</span></div>
+        <div class="skill-bar">
+            <div class="skill-level css" style="width: 80%;"></div>
+        </div>
+    </div>
+    <div class="skill" >
+        <div class="skill-label">JavaScript<span>70%</span></div>
+        <div class="skill-bar">
+          <div class="skill-level js" style="width: 70%;"></div>
+        </div>
+    </div>
+    <div class="skill">
+        <div class="skill-label">PHP<span>80%</span></div>
+        <div class="skill-bar">
+          <div class="skill-level php" style="width:80%;"></div>
+        </div>    
+    </div>   
+  </div>
+</section>    
+<!-- Skill section end -->  
+
+<!-- Section Gallery yang berisi projek -->
+  <section id="gallery" class="gallery">
+    <h2>My Gallery</h2>
+  <div class="gallery-image" data-aos="zoom-in-up">
+    <a href="img/projek1.png">
+      <img src="img/projek1.png" alt="">
+    </a>  
+    <a href="img/projek2.png">
+      <img src="img/projek2.png" alt="">
+    </a>  
+    <a href="img/projekX.jpg">
+      <img src="img/projekX.jpg" alt="">
+    </a>  
+    <a href="img/projekG.jpg">
+      <img src="img/projekG.jpg" alt="">
+    </a>  
+    <a href="img/flowchart.png">
+      <img src="img/flowchart.png" alt="">
+    </a>  
+  </div>  
+</section> 
+<!-- Gallery section end --> 
+
+
+<!-- Contact section start-->
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>  
+  <div class="row" data-aos="fade-up-right">
+    
+<form id="contactForm"> 
+    <div class="input-grup">
+      <i data-feather="user"></i>
+      <input type="text" placeholder="Nama">
+    </div>  
+    <div class="input-grup">
+      <i data-feather="mail"></i>
+      <input type="text" placeholder="E-mail">
+    </div>  
+    <div class="input-grup">
+      <i data-feather="phone"></i>
+      <input type="text" placeholder="No. Hp">
+    </div>  
+    <textarea id="message" cols="20" rows="5" placeholder="Isi Pesan" required></textarea>
+    <button type="submit" class="btn">Send Message</button>
+  </form>  
+</div>  
+</section>
+<!-- Contact section end -->
+
+
+<!-- Footer start -->
+<footer>
+  <div class="social"> 
+  <a href="https://youtube.com/@knsaawjya1" target="_blank"><i data-feather="youtube"></i></a>
+  <a href="https://www.instagram.com/kansawj" target="_blank"><i data-feather="instagram"></i></a>
+  <a href="www.linkedin.com/in/kansa-wijaya-90231a335" target="_blank"><i data-feather="linkedin"></i></a>
+</div>      
+
+  <div class="link">
+    <a href="#home">Home</a>
+    <a href="#skill">Skill</a>
+    <a href="#gallery">Galery</a>
+    <a href="#contact">Contact</a>
+  </div>  
+  
+  <div class="credit">
+    <p>Created by <a href="">Kansa</a> | &copy; 2024 All Rights Reserved</p>
+  </div>  
+</footer> 
+<!-- Footer end --> 
+
+<!-- Scroll to Top -->
+  <div id="scroll-button">
+    <span id="progress-value"><i data-feather="arrow-up"></i> 
+    </span>
+   </div>
+
+<!-- Feather Icons -->
+    <script>
+      feather.replace();
+    </script>
+
+<!--  My Javascript -->
+  <!-- Efek animasi -->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+  AOS.init({
+    offset:300,
+    duration:1400
+  });
+  </script>
+
+  <!-- Gallery onclick -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery-js/1.4.0/js/lightgallery.min.js"></script>
+
+  <!-- File untuk java -->
+  <script src="js/script.js"></script>
+</body>
+</html>
